@@ -17,8 +17,7 @@ from art import Canvas
 ASSETS = pathlib.Path(__file__).resolve().parent.parent / "assets"
 
 TITLE = "MORNINGSTAR"
-DEK = "SMALL SOFTWARE THAT FEELS ALIVE"
-CAPTION = "JAVASCRIPT + ELECTRON + NODE"
+DEK = "CODER AND GAMER WHO LIKES TO VIBE"
 W = 220  # virtual canvas width
 
 # Stepped, not smooth, so the motion stays on the pixel grid's terms. Visitors
@@ -36,7 +35,7 @@ CSS = """
 """.replace("\n", "")
 
 HORIZON = 72  # desk surface: everything below is foreground shadow
-BANNER_H = 88
+BANNER_H = 78
 
 
 def draw(theme):
@@ -53,7 +52,7 @@ def draw(theme):
     # Stars at night, faint dawn specks by day. Fixed positions, not random:
     # the render must be deterministic or every run dirties the diff.
     specks = [(24, 5), (38, 12), (57, 4), (72, 16), (96, 7), (113, 3),
-              (129, 14), (148, 6), (162, 19), (177, 4), (208, 26), (12, 22),
+              (129, 14), (148, 6), (162, 19), (177, 4), (212, 10), (12, 22),
               (206, 44), (46, 44), (167, 48), (30, 52),
               (118, 50), (152, 41), (68, 47), (196, 54)]
     for i, (sx, sy) in enumerate(specks):
@@ -132,10 +131,7 @@ def draw(theme):
         c.sprite(art.ZED, x, y, {"#": theme["title"]}, size)
     c.motion = ""
 
-    caption_y = HORIZON + (BANNER_H - HORIZON - font.height(1)) // 2
-    font.blit(c, CAPTION, 12, caption_y, theme["muted"], scale=1)
-
-    return c.svg("Morningstar: small software that feels alive", CSS)
+    return c.svg("Morningstar: coder and gamer who likes to vibe", CSS)
 
 
 def _disc_rows(r):

@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Morningstar: small software that feels alive. A pixel-art desk with a plant, a monitor full of code, a steaming mug and a sleeping cat." src="./assets/banner-light.svg" width="100%">
+  <img alt="Morningstar: coder and gamer who likes to vibe. A pixel-art desk with a plant, a monitor full of code, a steaming mug and a sleeping cat." src="./assets/banner-light.svg" width="100%">
 </picture>
 
-I build small software and see it through to something you can run: a cat that lives on your taskbar, and an engine that turns a lesson into a game. Both are free, open source and tested on every push.
+Coder and gamer who likes to vibe. Here are two things I made: a cat that lives on your taskbar, and a generator that turns a lesson into a game. Both are free and open source.
 
 ## [Cursor Cat](https://github.com/morningstarlv99/cursor-cat)
 

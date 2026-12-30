@@ -85,10 +85,6 @@ def width(text, scale=1):
     return (len(str(text)) * ADVANCE - 1) * scale
 
 
-def height(scale=1):
-    return GLYPH_H * scale
-
-
 def blit(canvas, text, x, y, color, scale=1):
     """Draw text with its top-left corner at (x, y). Returns the x it ended at."""
     cx = x
